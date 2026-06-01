@@ -61,7 +61,7 @@ Thumbs.db
 *.tmp
 *.bak
 *.temp
-
+.env
 # Static files
 /staticfiles/
 /static/
